@@ -1,0 +1,6 @@
+{
+  "name": "ICU 1 KPI Surveillance & Workspace Hub",
+  "description": "ระบบจัดเก็บข้อมูลสถิติตัวชี้วัด (KPI) หน่วยงานหอผู้ป่วยหนัก 1 (ICU 1) แบ่งตาม 4 มิติและปีงบประมาณ เชื่อมต่อและจัดเก็บข้อมูลใน Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
